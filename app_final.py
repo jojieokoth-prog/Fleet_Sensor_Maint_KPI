@@ -1,14 +1,3 @@
-"""
-Railway Fleet Sensor Analytics Dashboard
-Streamlit deployment entry point: app.py
-
-Analyses:
-Q1 - Operational load and sensor metrics across railway lines
-Q2 - Wheel wear progression and wear rate per 1,000 km
-Q3 - Telemetry anomaly detection using Z-scores
-Q4 - Pearson correlations and multiple linear regression
-"""
-
 from pathlib import Path
 import numpy as np
 import pandas as pd
